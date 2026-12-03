@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T15:40:18Z",
+  "generated_at": "2026-12-03T21:22:24Z",
   "source": "css",
   "menu": {
     "Café 3": {
@@ -46,10 +46,10 @@
       ],
       "lunch": [
         "Jasmine Rice",
-        "Stir Fried Bok Choy",
         "Spicy Garlic Eggplant Stir-Fry Halal",
         "Thai Green Curry",
         "Winter Squash & Garbanzo Coconut Curry",
+        "Garlic Green Been Stir Fry",
         "Kosher BBQ Baked Chicken",
         "Roasted Red Potatoes with Garlic",
         "Sauteed Carrots Squash and Red Pepper",
@@ -278,12 +278,12 @@
         "Medium Grain Rice",
         "Green Beans Garlic Stir Fry",
         "Edamame Potsticker",
-        "Farfalle Pasta",
+        "Rotini Pasta",
         "Beef Bolognese Sauce",
         "Lentil Bolognese Sauce",
         "Roasted Asparagus",
-        "Bread Stick Focaccia",
-        "Halal Broccoli Beef",
+        "Hawaiian Dinner Roll",
+        "Halal Ground Beef",
         "Sweet Potato Chickpea Curry",
         "Long Grain Rice",
         "Honey Glazed Carrots",
@@ -333,6 +333,7 @@
         "Egg Salad",
         "Blueberry Pie",
         "Red Velvet Cake",
+        "Peach Pie",
         "Boston Cream Pie",
         "Vegetable Deluxe Pizza",
         "Bacon and Kale Pizza"
