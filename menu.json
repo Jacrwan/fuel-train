@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T21:23:51Z",
+  "generated_at": "2026-12-05T03:23:37Z",
   "source": "css",
   "menu": {
     "Café 3": {
@@ -105,15 +105,15 @@
         "Aurora Sauce",
         "Marinara Sauce",
         "Steamed Broccoli and Cauliflower",
-        "Garlic Toast",
+        "Hawaiian Dinner Roll",
         "Halal Chicken Breast",
-        "Plant Based Cheese Sauce",
         "Gluten Free Penne Pasta",
         "Brown Rice",
         "Squash Medley",
         "Steamed Broccoli",
+        "Shredded Vegan Cheese",
         "Native Three Sisters Bean Soup",
-        "Broccoli Cheddar Soup",
+        "Tomato Bisque Soup",
         "Romaine Lettuce",
         "Base - Mixed Greens",
         "Baby Spinach",
@@ -252,7 +252,7 @@
         "Beef Meatball Marinara",
         "Garlic Bread",
         "New England Clam Chowder",
-        "Cauliflower Masala Soup",
+        "Tuscan Mushroom Bean Soup",
         "Romaine Lettuce",
         "Baby Spinach",
         "Base - Mixed Greens",
@@ -396,11 +396,7 @@
         "General Tso Tofu",
         "Snap Pea Mushroom Stir Fry",
         "Jasmine Rice",
-        "Kimchi Chicken Potsticker",
-        "PoBoy Tempura Cauliflower Sandwich",
-        "PoBoy Catfish Sandwich",
-        "Hush Puppies and Remoulade",
-        "Creole Coleslaw",
+        "Chicken Potsticker",
         "Rigatoni Pasta",
         "Marinara Sauce",
         "Chicken Alfredo Sauce",
@@ -459,7 +455,9 @@
         "Egg Salad",
         "French Cream Cheesecake",
         "Vegan Lemon Sugar Cookies",
-        "Black Forest Cake"
+        "Black Forest Cake",
+        "Bacon and Kale Pizza",
+        "Cheese Pizza"
       ]
     },
     "Foothill": {
